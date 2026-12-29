@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title><![CDATA[石小龙 — 嵌入式软件与机器人]]></title>
+    <title><![CDATA[xiaolong54 — 嵌入式软件与机器人]]></title>
     <link>https://xiaolong54.github.io</link>
     <description><![CDATA[我在重庆大学读机器人工程。做过无线姿态传感器、数据手套，也用 LeRobot 训练机械臂抓取桌上的物品。]]></description>
     <language>zh-CN</language>
